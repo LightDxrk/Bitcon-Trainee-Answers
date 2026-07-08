@@ -1,0 +1,6 @@
+pandas>=3.0.3
+sqlalchemy>=2.0.51
+psycopg2-binary>=2.9.12
+numpy>=2.5.1
+beatifulsoup4>=4.15.0
+dotenv>=0.9.9
